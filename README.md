@@ -7,7 +7,7 @@
 - OpenAPI 3.1 spec: https://radarhit.com/api/v1/openapi.json
 - Official MCP Registry: `com.radarhit/radar`
 
-Built for English- and Russian-speaking creators, marketers, agencies, brands and developers: English and Russian interface, videos and creators in any language from 58 countries. Data on December 13, 2026: 474K+ videos from 89K creators, 66K with speech transcripts, five platforms (TikTok, Instagram Reels, YouTube Shorts, Facebook Reels, Snapchat Spotlight), 61 ready-made niches.
+Built for English- and Russian-speaking creators, marketers, agencies, brands and developers: English and Russian interface, videos and creators in any language from 58 countries. Data on December 13, 2026: 476K+ videos from 89K creators, 66K with speech transcripts, 38,965 new videos in the last 48 hours, five platforms (TikTok, Instagram Reels, YouTube Shorts, Facebook Reels, Snapchat Spotlight), 61 ready-made niches, 58 countries.
 
 ## 1. Get a key
 
@@ -40,6 +40,19 @@ Python: [examples/best_videos.py](examples/best_videos.py). Main endpoints: `/ap
 
 Parameters of `videos/best` and `videos/search`: `q`, `niche`, `platforms` (`yt,tt,ig,fb,sc`), `region` (continent or country code), `period` (`day`, `3d`, `week`, `14d`, `month`, `3mo`, `year`, `all`), `sort` (`viral`, `views`, `new`, `fast`, `likes`, `comments`, `shares`, `er`, `x`, `reach`), `views_min`, `lang`, `limit`, `offset`.
 
+## Pricing
+
+Radar is **free right now** — everything open, no card, no credits. When paid plans launch: a free plan forever and 14 days of Pro with no card; **Pro $19**, **Studio $49** a month. Details: https://radarhit.com/en/pricing
+
+## Why Radar
+
+- **Fresh:** a new video is measured every 30 minutes; first measurement of a new TikTok ≈ 5 hours after posting (median). How we count: https://radarhit.com/en/freshness
+- **Five platforms in one feed:** TikTok, Instagram Reels, YouTube Shorts, Facebook Reels, Snapchat Spotlight.
+- **Any country:** worldwide, by continent or in any of 58 countries.
+- **×N outlier score** against the creator's median, outliers from ×10: https://radarhit.com/en/viral-score
+- **English and Russian** interface; videos and creators in any language.
+- **From trend to video:** hook breakdown, script, Content Factory for finished videos, Instagram DM chatbot.
+
 ## Who it is for
 
 - **Creators and personal brands** — what goes viral in your topic worldwide, the hook breakdown and a script for your topic.
@@ -51,7 +64,7 @@ Parameters of `videos/best` and `videos/search`: `q`, `niche`, `platforms` (`yt,
 
 ## По-русски
 
-RadarHit (Radar) — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Подключается по MCP и REST API к ChatGPT, Claude, Gemini, Cursor и любой программе. Ключ — на https://radarhit.com в «Мой аккаунт → API». Подробно: https://radarhit.com/connect.
+RadarHit (Radar) — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Подключается по MCP и REST API к ChatGPT, Claude, Gemini, Cursor и любой программе. Ключ — на https://radarhit.com в «Мой аккаунт → API». Подробно: https://radarhit.com/connect. Сейчас Radar бесплатный — всё открыто, без карты; когда включим тарифы: Pro $19, Studio $49 в месяц (https://radarhit.com/pricing). В базе 476 тыс.+ роликов, 61 ниша, 58 стран.
 
 ## 中文
 
