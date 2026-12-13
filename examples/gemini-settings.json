@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "radar": { "httpUrl": "https://radarhit.com/k/<key>/mcp" }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "radar": { "type": "http", "url": "https://radarhit.com/k/<key>/mcp" }
+  }
+}
