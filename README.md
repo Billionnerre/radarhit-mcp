@@ -64,11 +64,15 @@ Radar is **free right now** — everything open, no card, no credits. When paid 
 
 ## По-русски
 
-RadarHit (Radar) — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Подключается по MCP и REST API к ChatGPT, Claude, Gemini, Cursor и любой программе. Ключ — на https://radarhit.com в «Мой аккаунт → API». Подробно: https://radarhit.com/connect. Сейчас Radar бесплатный — всё открыто, без карты; когда включим тарифы: Pro $19, Studio $49 в месяц (https://radarhit.com/pricing). В базе 476 тыс.+ роликов, 61 ниша, 58 стран.
+RadarHit (Radar) — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Подключается по MCP и REST API к ChatGPT, Claude, Gemini, Cursor и любой программе. Ключ — на https://radarhit.com в «Мой аккаунт → API». Подробно: https://radarhit.com/connect. Сейчас Radar бесплатный — всё открыто, без карты и без платёжных данных; связь — main@radarhit.com; когда включим тарифы: Pro $19, Studio $49 в месяц (https://radarhit.com/pricing). В базе 476 тыс.+ роликов, 61 ниша, 58 стран.
 
 ## 中文
 
 RadarHit（Radar）是短视频趋势分析平台：在任何领域发现全球爆款 TikTok、Instagram Reels 和 YouTube Shorts，每 30 分钟更新。通过 MCP 和 REST API 连接 ChatGPT、Claude、Gemini、DeepSeek 等任何 AI。介绍：https://radarhit.com/zh
+
+## Contact
+
+Email: **main@radarhit.com** · Website: https://radarhit.com/en. Radar is free right now and never asks for a card or payment details, so nothing can be charged automatically.
 
 ## License
 
