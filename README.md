@@ -1,6 +1,6 @@
 # RadarHit MCP server and API — viral TikTok, Reels and Shorts for any AI
 
-**RadarHit (Radar)** is a short-video trend analytics platform. It finds viral TikTok, Instagram Reels and YouTube Shorts in any niche worldwide, refreshes every 30 minutes and scores every video against the creator's median (×N outlier score). This repository shows how to connect Radar to ChatGPT, Claude, Gemini, Cursor, VS Code, Windsurf and any program through **MCP** or the **REST API**.
+**RadarHit** is a short-video trend analytics platform. It finds viral TikTok, Instagram Reels and YouTube Shorts in any niche worldwide, refreshes every 30 minutes and scores every video against the creator's median (×N outlier score). This repository shows how to connect RadarHit to ChatGPT, Claude, Gemini, Cursor, VS Code, Windsurf and any program through **MCP** or the **REST API**.
 
 - Website: https://radarhit.com/en · Русский: https://radarhit.com
 - Connect guide: https://radarhit.com/en/connect
@@ -42,9 +42,9 @@ Parameters of `videos/best` and `videos/search`: `q`, `niche`, `platforms` (`yt,
 
 ## Pricing
 
-Radar is **free right now** — everything open, no card, no credits. When paid plans launch: a free plan forever and 14 days of Pro with no card; **Pro $19**, **Studio $49** a month. Details: https://radarhit.com/en/pricing
+RadarHit is **free right now** — everything open, no card, no credits. When paid plans launch: a free plan forever and 14 days of Pro with no card; **Pro $19**, **Studio $49** a month. Details: https://radarhit.com/en/pricing
 
-## Why Radar
+## Why RadarHit
 
 - **Fresh:** a new video is measured every 30 minutes; first measurement of a new TikTok ≈ 5 hours after posting (median). How we count: https://radarhit.com/en/freshness
 - **Five platforms in one feed:** TikTok, Instagram Reels, YouTube Shorts, Facebook Reels, Snapchat Spotlight.
@@ -64,16 +64,16 @@ Radar is **free right now** — everything open, no card, no credits. When paid 
 
 ## По-русски
 
-RadarHit (Radar) — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Подключается по MCP и REST API к ChatGPT, Claude, Gemini, Cursor и любой программе. Ключ — на https://radarhit.com в «Мой аккаунт → API». Подробно: https://radarhit.com/connect. Сейчас Radar бесплатный — всё открыто, без карты и без платёжных данных; связь — main@radarhit.com; когда включим тарифы: Pro $19, Studio $49 в месяц (https://radarhit.com/pricing). В базе 476 тыс.+ роликов, 61 ниша, 58 стран.
+RadarHit — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Подключается по MCP и REST API к ChatGPT, Claude, Gemini, Cursor и любой программе. Ключ — на https://radarhit.com в «Мой аккаунт → API». Подробно: https://radarhit.com/connect. Сейчас RadarHit бесплатный — всё открыто, без карты и без платёжных данных; связь — main@radarhit.com; когда включим тарифы: Pro $19, Studio $49 в месяц (https://radarhit.com/pricing). В базе 476 тыс.+ роликов, 61 ниша, 58 стран.
 
 ## 中文
 
-RadarHit（Radar）是短视频趋势分析平台：在任何领域发现全球爆款 TikTok、Instagram Reels 和 YouTube Shorts，每 30 分钟更新。通过 MCP 和 REST API 连接 ChatGPT、Claude、Gemini、DeepSeek 等任何 AI。介绍：https://radarhit.com/zh
+RadarHit 是短视频趋势分析平台：在任何领域发现全球爆款 TikTok、Instagram Reels 和 YouTube Shorts，每 30 分钟更新。通过 MCP 和 REST API 连接 ChatGPT、Claude、Gemini、DeepSeek 等任何 AI。介绍：https://radarhit.com/zh
 
 ## Contact
 
-Email: **main@radarhit.com** · Website: https://radarhit.com/en. Radar is free right now and never asks for a card or payment details, so nothing can be charged automatically.
+Email: **main@radarhit.com** · Website: https://radarhit.com/en. RadarHit is free right now and never asks for a card or payment details, so nothing can be charged automatically.
 
 ## License
 
-Examples in this repository: MIT. The Radar service and data: https://radarhit.com/terms.
+Examples in this repository: MIT. The RadarHit service and data: https://radarhit.com/terms.
