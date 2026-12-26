@@ -1,0 +1,9 @@
+video_length,words_median,words_from,words_to
+10 seconds,19,13,26
+15 seconds,26,15,40
+20 seconds,39,19,59
+30 seconds,70,40,97
+40 seconds,112,66,143
+60 seconds,177,115,215
+90 seconds,251,197,302
+2 minutes,356,268,426

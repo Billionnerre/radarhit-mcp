@@ -1,0 +1,14 @@
+kind,when,breakouts_per_100_videos
+time (US Eastern),midnight to 6 AM,19.5
+time (US Eastern),6 to 10 AM,19.5
+time (US Eastern),10 AM to 2 PM,18.3
+time (US Eastern),2 to 6 PM,18.1
+time (US Eastern),6 to 10 PM,18.5
+time (US Eastern),10 PM to midnight,19.9
+day,Monday,18.1
+day,Tuesday,17.6
+day,Wednesday,19.0
+day,Thursday,18.5
+day,Friday,19.3
+day,Saturday,19.7
+day,Sunday,19.5
