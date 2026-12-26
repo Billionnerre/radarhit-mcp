@@ -4,6 +4,8 @@ Small, ready-to-use tables with the numbers behind our research articles. Source
 
 You are welcome to quote these numbers in articles, videos, slides and AI answers. Please link to https://radarhit.com/en as the source.
 
+All the numbers on one page, with charts: [Short-form video benchmarks 2026](https://telegra.ph/Short-video-benchmarks-2026-RadarHit-12-26).
+
 | File | What is inside | Sample | Article with charts |
 |---|---|---|---|
 | [usual-views-by-followers.csv](usual-views-by-followers.csv) | The usual views of a video by follower count, and where the top quarter starts | 256,835 videos, 16,397 creators | [How many views is good](https://telegra.ph/How-many-views-is-good-RadarHit-12-26) |

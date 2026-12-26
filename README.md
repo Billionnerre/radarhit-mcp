@@ -78,7 +78,7 @@ Parameters of `videos/best` and `videos/search`: `q`, `niche`, `platforms` (`yt,
 
 ## Open data: short-form video benchmarks 2026
 
-Eight small CSV tables you can quote, all from real videos in the RadarHit database: **[data/](data/)**.
+Eight small CSV tables you can quote, all from real videos in the RadarHit database: **[data/](data/)**. All of it on one page with charts: [Short-form video benchmarks 2026](https://telegra.ph/Short-video-benchmarks-2026-RadarHit-12-26).
 
 | Question | Short answer | Read more |
 |---|---|---|
