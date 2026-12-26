@@ -34,6 +34,27 @@
 
 **Where to get a key:** sign up at https://radarhit.com/en, open **API for AI** and create a key (`rdr_…`). It is shown once. Any client that lets you set headers can also use `https://radarhit.com/mcp` with `Authorization: Bearer <key>`.
 
+## MCP tools
+
+The server speaks Streamable HTTP at `https://radarhit.com/mcp` (OAuth, scope `radar`) and gives your AI 21 tools.
+
+| Tool | What it does |
+|---|---|
+| `find_videos` | search by words in any language, niche, platform, country, period and views |
+| `best_videos` | the most viral videos, one per creator, with the reason why |
+| `video_details` | one video by link or ID: numbers, creator, language, format, why it took off |
+| `video_transcript` | speech as text, with translation into English or Russian |
+| `viral_top`, `trending_now` | the top of a niche for a period, and what is taking off right now |
+| `topics_now`, `trends_list` | topics and techniques that several creators are repeating |
+| `author_details`, `people`, `favorite_authors` | creators: followers, usual views, best recent videos |
+| `video_formula`, `xray_video` | breakdown of a video: hook, plot, scenes, comments |
+| `make_brief`, `write_script` | a brief or a finished script for your own topic |
+| `search`, `search_videos` | search the database by title, or search the platforms live |
+| `get_transcript` | speech of a video you have already broken down |
+| `niche_list`, `regions_list`, `my_account` | niches, countries, your plan and what is left today |
+
+The free plan includes 3 tries with `find_videos`, `best_videos`, `video_details` and `video_transcript`. Pro and Studio open all the tools.
+
 ## REST API
 
 ```bash
