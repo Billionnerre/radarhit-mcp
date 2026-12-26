@@ -1,5 +1,7 @@
 # RadarHit MCP server and API: viral TikTok, Reels and Shorts for any AI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-billionnerre-radarhit-mcp-73341624/badge.svg)](https://www.tensorblock.co/mcp/servers/github-billionnerre-radarhit-mcp-73341624)
+
 **RadarHit** is a short-video trend analytics platform. It finds viral TikTok, Instagram Reels and YouTube Shorts in any niche worldwide, refreshes every 30 minutes and shows how many times each video beat its creator's usual views (the **×N outlier score**). This repository shows how to connect RadarHit to ChatGPT, Claude, Gemini, Cursor, VS Code, Windsurf and your own apps over **MCP** or the **REST API**, and shares open [benchmark tables](data/) from our research.
 
 [Website](https://radarhit.com/en) · [Connect your AI](https://radarhit.com/en/connect) · [What is trending now](https://radarhit.com/en/trends) · [Pricing](https://radarhit.com/en/pricing) · [OpenAPI spec](https://radarhit.com/api/v1/openapi.json) · Official MCP Registry: `com.radarhit/radar` · [Glama](https://glama.ai/mcp/connectors/com.radarhit/radar)
