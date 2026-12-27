@@ -1,0 +1,43 @@
+{
+  "name": "radarhit",
+  "version": "1.0.0",
+  "description": "Find viral TikTok, Instagram Reels and YouTube Shorts in any niche, see how far each one beat its creator's usual views, read transcripts and hooks, and turn a hit into a script.",
+  "author": {
+    "name": "RadarHit",
+    "url": "https://radarhit.com/en"
+  },
+  "homepage": "https://radarhit.com/en/connect",
+  "repository": "https://github.com/Billionnerre/radarhit-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "tiktok",
+    "instagram-reels",
+    "youtube-shorts",
+    "viral-videos",
+    "trends",
+    "social-media",
+    "content-research"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "RadarHit",
+    "shortDescription": "Find viral TikToks and Reels",
+    "longDescription": "Find viral TikTok, Instagram Reels and YouTube Shorts in any niche, see how far each one beat its creator's usual views, read transcripts and hooks, and turn a hit into a script. The hosted server covers 1.2M+ videos in 58 countries and refreshes every 30 minutes. Sign in with a free RadarHit account; no card needed.",
+    "developerName": "RadarHit",
+    "category": "Productivity",
+    "capabilities": [],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "websiteURL": "https://radarhit.com/en",
+    "supportURL": "https://radarhit.com/en/connect",
+    "privacyPolicyURL": "https://radarhit.com/en/privacy",
+    "termsOfServiceURL": "https://radarhit.com/en/terms",
+    "defaultPrompt": [
+      "What went viral in fitness on TikTok this week?",
+      "Find Reels that beat their creator's usual views 10 times",
+      "Break down this video and write a script for my topic"
+    ]
+  }
+}

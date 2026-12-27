@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "radarhit": {
+      "type": "http",
+      "url": "https://radarhit.com/mcp"
+    }
+  }
+}

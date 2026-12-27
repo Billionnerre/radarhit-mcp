@@ -1,0 +1,10 @@
+{
+  "name": "radarhit",
+  "version": "1.0.0",
+  "description": "Find viral TikTok, Instagram Reels and YouTube Shorts in any niche, see how far each one beat its creator's usual views, read transcripts and hooks, and turn a hit into a script.",
+  "mcpServers": {
+    "radarhit": {
+      "httpUrl": "https://radarhit.com/mcp"
+    }
+  }
+}

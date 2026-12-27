@@ -6,7 +6,7 @@
 
 ![How many times a video beat its creator's usual views](assets/xn-svet-en.jpg)
 
-**In the database on December 26, 2026:** 1.2M+ videos, 173K creators, 125K videos with speech transcripts, 53,927 new videos in 48 hours, TikTok, Instagram Reels and YouTube Shorts, 75 ready-made niches, 58 countries. [Live numbers](https://radarhit.com/en/freshness).
+**In the database on December 27, 2026:** 1.2M+ videos, 179K creators, 130K videos with speech transcripts, 56,868 new videos in 48 hours, TikTok, Instagram Reels and YouTube Shorts, 77 ready-made niches, 58 countries. [Live numbers](https://radarhit.com/en/freshness).
 
 ## What you can ask your AI
 
@@ -33,6 +33,16 @@
 | n8n, Make, Zapier, Google Sheets | REST API with your key |
 
 **Where to get a key:** sign up at https://radarhit.com/en, open **API for AI** and create a key (`rdr_…`). It is shown once. Any client that lets you set headers can also use `https://radarhit.com/mcp` with `Authorization: Bearer <key>`.
+
+### Install as a plugin
+
+This repository is also a ready plugin: the hosted MCP server plus a [viral video research skill](skills/viral-video-research/SKILL.md). You sign in to RadarHit on the first call, no key needed.
+
+| Client | Command |
+|---|---|
+| Claude Code | `/plugin marketplace add Billionnerre/radarhit-mcp`, then `/plugin install radarhit@radarhit` |
+| Gemini CLI | `gemini extensions install https://github.com/Billionnerre/radarhit-mcp` |
+| Codex | the manifest is in [.codex-plugin/plugin.json](.codex-plugin/plugin.json) |
 
 ## MCP tools
 
