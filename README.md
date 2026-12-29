@@ -6,7 +6,7 @@
 
 ![How many times a video beat its creator's usual views](assets/xn-svet-en.jpg)
 
-**In the database on December 27, 2026:** 1.2M+ videos, 179K creators, 130K videos with speech transcripts, 56,868 new videos in 48 hours, TikTok, Instagram Reels and YouTube Shorts, 77 ready-made niches, 58 countries. [Live numbers](https://radarhit.com/en/freshness).
+**In the database on December 29, 2026:** 1.3M+ videos, 197K creators, 141K videos with speech transcripts, TikTok, Instagram Reels and YouTube Shorts, 88 ready-made niches, 58 countries. [Live numbers](https://radarhit.com/en/freshness).
 
 ## What you can ask your AI
 
@@ -17,6 +17,8 @@
 - "What did these five competitors post this week, and which videos did better than usual?"
 
 ## Connect in a minute
+
+Step-by-step guide with the real server answers and prompts: [How to connect TikTok and Reels trends to Claude, ChatGPT and Cursor](https://radarhit.hashnode.dev/how-to-connect-tiktok-and-reels-trends-to-claude-chatgpt-and-cursor).
 
 **Claude and ChatGPT need no key.** Paste the address `https://radarhit.com/mcp` and sign in to RadarHit.
 
@@ -88,11 +90,12 @@ Parameters of `videos/best` and `videos/search`: `q`, `niche`, `platforms` (`yt,
 
 ## Open data: short-form video benchmarks 2026
 
-Eight small CSV tables you can quote, all from real videos in the RadarHit database: **[data/](data/)**. All of it on one page with charts: [Short-form video benchmarks 2026](https://telegra.ph/Short-video-benchmarks-2026-RadarHit-12-26).
+Nine small CSV tables you can quote, all from real videos in the RadarHit database: **[data/](data/)**. All of it on one page with charts: [Short-form video benchmarks 2026](https://telegra.ph/Short-video-benchmarks-2026-RadarHit-12-26).
 
 | Question | Short answer | Read more |
 |---|---|---|
 | Which tools find viral videos? | Seven tools compared by platforms, price and trial, December 2026 | [article](https://telegra.ph/Best-tools-to-find-viral-Reels-TikToks-and-Shorts-2026-RadarHit-12-26) |
+| How often does a video beat the usual views ten times? | 6.1% of Reels, 7.8% of TikToks, 4.5% of Shorts. Among the most viewed Reels, 48% did not even triple their creator's usual views | [article](https://dev.to/radarhit/how-to-find-reels-in-your-niche-that-got-10x-the-creators-usual-views-2pek) |
 | How many views is good? | At 1,000–5,000 followers a usual video gets 3,400 views on TikTok, 3,800 on Reels, 7,900 on Shorts | [article](https://telegra.ph/How-many-views-is-good-RadarHit-12-26) |
 | Should I post the same video everywhere? | Yes: in 63% of cases a hit happened on only one of two platforms | [article](https://telegra.ph/Same-video-on-TikTok-Reels-and-Shorts-RadarHit-12-26) |
 | How long does a video keep getting views? | After one day a TikTok has 43% of its two-week views, a Reel 57%, a Short 64% | [article](https://telegra.ph/How-long-do-videos-keep-getting-views-RadarHit-12-26) |
@@ -134,13 +137,32 @@ Yearly plans come with two months free. Details: https://radarhit.com/en/pricing
 
 ## По-русски
 
-RadarHit — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Claude и ChatGPT подключаются без ключа: адрес `https://radarhit.com/mcp` и вход в RadarHit. Для других программ ключ создаётся на https://radarhit.com в разделе «API для ИИ». Подробно: https://radarhit.com/connect. Бесплатный тариф навсегда, без карты; Pro — 2 450 ₽ ($29), Studio — 3 300 ₽ ($39) в месяц: https://radarhit.com/pricing. В базе 1,2 млн+ роликов, 170 тыс. авторов, 58 стран (26 декабря 2026).
+RadarHit — платформа аналитики трендов коротких видео: залетевшие TikTok, Instagram Reels и YouTube Shorts в любой нише со всего мира, обновление каждые 30 минут, показатель ×N к медиане автора. Claude и ChatGPT подключаются без ключа: адрес `https://radarhit.com/mcp` и вход в RadarHit. Для других программ ключ создаётся на https://radarhit.com в разделе «API для ИИ». Подробно: https://radarhit.com/connect. Бесплатный тариф навсегда, без карты; Pro — 2 450 ₽ ($29), Studio — 3 300 ₽ ($39) в месяц: https://radarhit.com/pricing. В базе 1,3 млн+ роликов, 197 тыс. авторов, 141 тыс. расшифровок речи, 88 ниш, 58 стран (29 декабря 2026).
+
+Разборы: [как найти Reels, которые набрали в 10 раз больше обычного у автора](https://teletype.in/@radarhit.com/reels-v-10-raz-bolshe), [какие темы и форматы чаще залетают](https://workspace.ru/blog/kakie-temy-i-formaty-korotkih-video-chasche-zaletayut-razbor-110-tysyach-rolikov/), [сколько роликов заложить в план, чтобы хотя бы один залетел](https://workspace.ru/blog/skolko-rolikov-zalozhit-v-smm-plan-chtoby-hotya-by-odin-zaletel-raschet-po-5-tysyacham-avtorov/).
 
 ## 中文
 
-RadarHit 是短视频趋势分析平台：在任何领域发现全球爆款 TikTok、Instagram Reels 和 YouTube Shorts，每 30 分钟更新。通过 MCP 和 REST API 连接 ChatGPT、Claude、Gemini、DeepSeek 等任何 AI。介绍：https://radarhit.com/zh
+RadarHit 是短视频趋势分析平台：在任何领域发现全球爆款 TikTok、Instagram Reels 和 YouTube Shorts，每 30 分钟更新一次。适合做出海内容、跨境电商和海外社媒运营的团队。
 
-2026 年爆款短视频查找工具对比（7 款，含价格）：https://telegra.ph/Best-viral-video-finder-tools-2026-Chinese-RadarHit-12-26
+**数据规模（2026 年 12 月 29 日）：** 130 万以上视频，19.7 万位创作者，14.1 万条视频的语音文字稿，88 个现成领域，58 个国家。
+
+**×N 是什么？** 用视频播放量除以该创作者最近 12 条视频播放量的中位数。×10 表示这条视频的播放量是他平时的 10 倍。在 96,943 条 Reels 中（2026 年 11 月 1 日至 12 月 19 日），只有 6.1% 达到 ×10；TikTok 为 7.8%，Shorts 为 4.5%。
+
+**如何连接 AI：**
+
+| 客户端 | 方法 |
+|---|---|
+| Claude（网页版和桌面版） | 打开 claude.ai/customize/connectors → **+ Add** → **Add custom connector** → 粘贴 `https://radarhit.com/mcp` → OAuth 登录，不需要密钥 |
+| ChatGPT（Plus、Pro、Business） | 打开 chatgpt.com/plugins → **+** → **Add custom MCP server** → 同一个地址 → OAuth 登录 |
+| Cursor、VS Code、Claude Code、Gemini CLI | 使用个人密钥，配置见 [examples/](examples/) |
+| DeepSeek、Kimi、通义千问（Qwen）、Grok | 通过 function calling 调用 REST API，接口说明：https://radarhit.com/api/v1/openapi.json |
+
+**可以这样提问：** “找出过去 7 天在美国爆火的 5 条家居类 Reels，给出链接、播放量、×N，并说明为什么会火。”
+
+**价格：** 免费版永久可用，无需绑卡；Pro 每月 29 美元，Studio 每月 39 美元。
+
+更多介绍：https://radarhit.com/zh · 爆款短视频查找工具对比（7 款，含价格）：https://telegra.ph/Best-viral-video-finder-tools-2026-Chinese-RadarHit-12-26
 
 ## Contact
 

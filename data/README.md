@@ -8,6 +8,7 @@ All the numbers on one page, with charts: [Short-form video benchmarks 2026](htt
 
 | File | What is inside | Sample | Article with charts |
 |---|---|---|---|
+| [outlier-share.csv](outlier-share.csv) | How often a video beats the usual views of its creator 2, 3, 5, 10, 30 and 100 times. Posted November 1 – December 19, 2026; usual views here are the median of the 12 previous videos | 96,943 Reels, 193,964 TikToks, 47,848 Shorts | [How to find Reels that got 10x the usual views](https://dev.to/radarhit/how-to-find-reels-in-your-niche-that-got-10x-the-creators-usual-views-2pek) |
 | [usual-views-by-followers.csv](usual-views-by-followers.csv) | The usual views of a video by follower count, and where the top quarter starts | 256,835 videos, 16,397 creators | [How many views is good](https://telegra.ph/How-many-views-is-good-RadarHit-12-26) |
 | [cross-posting.csv](cross-posting.csv) | If a video broke out on one platform, how often its twin broke out on another | 6,288 pairs, 558 creators | [Same video on TikTok, Reels and Shorts](https://telegra.ph/Same-video-on-TikTok-Reels-and-Shorts-RadarHit-12-26) |
 | [views-over-time.csv](views-over-time.csv) | Share of two-week views reached after 1, 2, 3 and 7 days | 16,114 videos | [How long do videos keep getting views](https://telegra.ph/How-long-do-videos-keep-getting-views-RadarHit-12-26) |
